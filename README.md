@@ -2,13 +2,20 @@
 
 A responsive, dependency-free group website for CompMusLang at NIT Calicut.
 
+## Pages
+
+- `index.html` — group overview, people and Joe Cheri Ross's profile and publications
+- `music-information-retrieval.html` — Music Information Retrieval
+- `multimodal-language.html` — Multimodal Language Processing
+- `computational-psychology.html` — Computational Psychology
+
 ## Preview
 
 Open `index.html` in a browser, or serve this directory with any static web server.
 
 ## Deployment
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` publishes the root static site to GitHub Pages when changes are pushed to `main`. Enable GitHub Pages with **GitHub Actions** as the build and deployment source in the repository's Pages settings. The published URL is shown in the `github-pages` deployment environment after the workflow succeeds.
+The GitHub Actions workflow in `.github/workflows/deploy.yml` publishes the root static site to GitHub Pages when changes are pushed to `main`. The published URL is shown in the `github-pages` deployment environment after the workflow succeeds.
 
 ## Updating people and portraits
 
