@@ -15,7 +15,7 @@ Open `index.html` in a browser, or serve this directory with any static web serv
 
 ## Deployment
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` publishes the root static site to GitHub Pages when changes are pushed to `main`. The published URL is shown in the `github-pages` deployment environment after the workflow succeeds.
+The GitHub Actions workflow in `.github/workflows/static.yml` publishes the root static site to GitHub Pages when changes are pushed to `main`. The published URL is shown in the `github-pages` deployment environment after the workflow succeeds.
 
 ## Updating people and portraits
 
