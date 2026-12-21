@@ -8,6 +8,7 @@ A responsive, dependency-free group website for CompMusLang at NIT Calicut.
 - `music-information-retrieval.html` — Music Information Retrieval
 - `multimodal-language.html` — Multimodal Language Processing
 - `computational-psychology.html` — Computational Psychology
+- `collaborator-*.html` — individual collaborator profiles and source links
 
 ## Preview
 
@@ -19,4 +20,4 @@ The GitHub Actions workflow in `.github/workflows/static.yml` publishes the root
 
 ## Updating people and portraits
 
-The supplied resume identified student names and project topics, but did not include named collaborators, intern names, or collaborator portraits. The site deliberately avoids inventing these details. When approved photos are available, add them as local assets and update the people cards in `index.html` with descriptive `alt` text.
+Student names and project topics are based on the supplied resume; collaborator names and source links were supplied separately. Collaborator cards currently use initials because no portraits were provided. When approved photos are available, add them as local assets and update the cards and profiles with descriptive `alt` text.
