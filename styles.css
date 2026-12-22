@@ -226,6 +226,8 @@ h1, h2, h3, h4, p { margin-top: 0; }
 .collaborator-section p:not(.eyebrow) { max-width: 740px; margin: 0 0 12px; color: #52665e; font: 16px/1.75 var(--serif); }
 .collaborator-section .source-note { margin-top: 16px; }
 .source-link { display: inline-block; margin: 5px 16px 0 0; color: #874126; font-size: 13px; font-weight: 700; text-underline-offset: 3px; }
+.collaborator-publications { margin: 0; padding-left: 23px; color: #52665e; font: 14px/1.75 var(--serif); }
+.collaborator-publications li { margin: 0 0 14px; padding-left: 4px; }
 
 @media (max-width: 900px) {
   .hero, .section, .profile-section { padding-right: 7vw; padding-left: 7vw; }
